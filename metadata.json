@@ -1,0 +1,5 @@
+{
+  "name": "Gemini leichte Bilderstellung",
+  "description": "Eine Anwendung, mit der Benutzer Bilder mithilfe von Textaufforderungen mit dem Gemini 2.5 Flash Image-Modell bearbeiten können. Bearbeitete Bilder und ihre Aufforderungen werden in einer Galerie gespeichert, mit Optionen zum Kopieren der Aufforderung und zum Herunterladen eines zusammengesetzten Bildes.",
+  "requestFramePermissions": []
+}

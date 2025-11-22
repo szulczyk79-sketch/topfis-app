@@ -1,0 +1,22 @@
+{
+  "short_name": "Topfis Bildgenerator",
+  "name": "Topfis DELUX Bildgenerator",
+  "description": "Eine Anwendung, mit der Benutzer Bilder mithilfe von Textaufforderungen mit dem Gemini 2.5 Flash Image-Modell bearbeiten können.",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192 512x512"
+    },
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#D4AF37",
+  "background_color": "#0a0a0a"
+}
